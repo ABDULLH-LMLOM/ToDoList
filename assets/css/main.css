@@ -1,0 +1,30 @@
+.container{
+    font-family: monospace;
+    width: 400px;
+    margin: auto;
+    padding: 5px;
+    text-align: center;
+    background-color :white;
+    border-radius: 10px;
+
+}
+.container button , input  {
+    border-radius: 5px;
+    border: solid black 1px;
+    padding: 3px;
+    margin: 5px;
+}
+.container button {
+    background-color: burlywood;
+}
+.task{
+    background-color: antiquewhite;
+    padding: 3px;
+    margin: 5px 5px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+body{
+    background-color: bisque;
+}
